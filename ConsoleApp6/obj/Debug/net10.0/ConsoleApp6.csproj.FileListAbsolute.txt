@@ -1,0 +1,15 @@
+C:\Users\Administrator\source\repos\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.exe
+C:\Users\Administrator\source\repos\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.deps.json
+C:\Users\Administrator\source\repos\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.runtimeconfig.json
+C:\Users\Administrator\source\repos\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.dll
+C:\Users\Administrator\source\repos\ConsoleApp6\bin\Debug\net10.0\ConsoleApp6.pdb
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.dll
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\refint\ConsoleApp6.dll
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.pdb
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ConsoleApp6.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ref\ConsoleApp6.dll
+C:\Users\Administrator\source\repos\ConsoleApp6\obj\Debug\net10.0\ConsoleA.F7A32CA5.Up2Date
